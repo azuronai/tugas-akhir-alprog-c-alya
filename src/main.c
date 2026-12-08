@@ -1,4 +1,4 @@
-#include <stdio.h>
+/*#include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
@@ -124,5 +124,24 @@ int main() {
     free(namaTanaman);
     free(lokasiPenanaman);
     free(jadwalPenanaman);
+    return 0;
+}*/
+
+#include <stdio.h>
+
+struct tanaman {
+    char namaTanaman[50];
+    char lokasiPenanaman[2];
+};
+
+int main (){
+    struct tanaman ke1;
+
+    printf("Nama Tanaman: ");
+    scanf("%[^]", ke1.namaTanaman );
+
+    printf("Lokasi Penanaman: ");
+    scanf("%[^]", ke1.lokasiPenanaman);
+
     return 0;
 }
