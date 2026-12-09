@@ -36,3 +36,8 @@
 | Rekap Hasil Penyiraman Harian | **Fungsi & Pengolahan Kondisi** | `hitungRekapStatus()` | `src/main.c` |
 
 ## Lingkungan Pengujian, Kompilasi, dan Cara Menjalankan
+- **Lingkungan Pengujian** Windows: VScode, Kompilator GCC, dan Code::Blocks. Android: CodingC.
+- **Kompilasi** ```
+gcc src/main.c -o simple-plant-watering-schedule
+```
+- **Cara Menjalankan**./simple-plant-watering-schedule
