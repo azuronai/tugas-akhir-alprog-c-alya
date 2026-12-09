@@ -171,3 +171,6 @@ Telah Menggunakan Simple Plant Watering Schedule!
 1. Library C: '<stdio.h>', '<ctype.h>', dan '<string.h>'.
 2. Referensi Kode: 
     - Array of struct: [referensi 1](https://youtu.be/ytwY379A8i8?si=vca6DicW9IEOVYe1), [referensi 2](https://www.petanikode.com/c-struct/), dan [Referensi 3](https://www.geeksforgeeks.org/c/c-array-of-structure/).
+    - Fungsi Malloc: [ref 1](https://youtu.be/vkfe-JyxaPo?si=TGCGlNGVIx-5wJS1)
+    - Psuedocode: [ref 1](https://www.dicoding.com/blog/pseudocode-sebagai-panduan-menyusun-logika-sebelum-coding/)
+    - Fungsi: [ref 1](https://www.petanikode.com/c-fungsi/)
