@@ -34,10 +34,124 @@
 | Cari Nama Tanaman | **Searching (*Linear Search*)** | `cariTanaman()` & `searchTanpaKapital()` | `src/main.c` |
 | Rekap Hasil Penyiraman Harian | **Fungsi & Pengolahan Kondisi** | `hitungRekapStatus()` | `src/main.c` |
 
-## Lingkungan Pengujian, Kompilasi, dan Cara Menjalankan
+## Lingkungan Pengujian, Kompilasi, Cara Menjalankan, Contoh Penggunaan
 - **Lingkungan Pengujian:** Windows: VS Code, Kompilator GCC, Code::Blocks. dan Android: Coding C.
 - **Kompilasi:** `gcc src/main.c -o simple-plant-watering-schedule`
-- **Cara Menjalankan:** `./simple-plant-watering-schedule`
+- **Cara Menjalankan:** `./simple-plant-watering-schedule` (atau `simple-plant-watering-schedule.exe` pada Windows CMD)
+- **Contoh Penggunaan:**
+    ```c
+    1 = Ya, 0 = Tidak (data custom/isi sendiri)
+0
+Data Custom
+
+===================================================
+         SIMPLE PLANT WATERING SCHEDULE          
+===================================================
+1. Tambah Tanaman
+2. Tampilkan Semua List Tanaman
+3. Jadwal Penyiraman Terdekat
+4. Cari Tanaman
+5. Rekap Status Penyiraman Hari Ini
+6. Keluar Program
+===================================================
+Pilih menu (1-6): 1
+
+========================================
+  TAMBAH TANAMAN BARU (ID: 101)
+========================================
+Nama tanaman: Semanggi
+Lokasi Penanaman (Indoor = 1 atau Outdoor = 2): 1
+
+--- Jadwal Indoor (Semanggi) ---
+1. Seminggu sekali
+2. Dua minggu sekali
+3. Bebas (Maksimal 2 kali seminggu)
+Pilih jadwal (1/2/3): 1
+Disiram terakhir pada Hari ke-berapa? 1
+
+[] Tanaman 'Semanggi' berhasil ditambahkan!
+
+===================================================
+         SIMPLE PLANT WATERING SCHEDULE          
+===================================================
+1. Tambah Tanaman
+2. Tampilkan Semua List Tanaman
+3. Jadwal Penyiraman Terdekat
+4. Cari Tanaman
+5. Rekap Status Penyiraman Hari Ini
+6. Keluar Program
+===================================================
+Pilih menu (1-6): 1
+
+========================================
+  TAMBAH TANAMAN BARU (ID: 102)
+========================================
+Nama tanaman: Lidah Mertua
+Lokasi Penanaman (Indoor = 1 atau Outdoor = 2): 2
+
+--- Jadwal Outdoor (Lidah Mertua) ---
+1. Seminggu 7 kali (1x sehari)
+2. Seminggu 14 kali (2x sehari)
+Pilih jadwal (1/2): 2
+Disiram terakhir pada Hari ke-berapa? 3
+
+[Γ£ô] Tanaman 'Lidah Mertua' berhasil ditambahkan!
+
+===================================================
+         SIMPLE PLANT WATERING SCHEDULE          
+===================================================
+1. Tambah Tanaman
+2. Tampilkan Semua List Tanaman
+3. Jadwal Penyiraman Terdekat
+4. Cari Tanaman
+5. Rekap Status Penyiraman Hari Ini
+6. Keluar Program
+===================================================
+Pilih menu (1-6): 3
+
+Data Diurutkan Dari Jadwal Penyiraman Terdekat!
+
+---------------------------------------------------------------------------------------------------
+| ID   | Nama Tanaman     | Lokasi   | Keterangan Jadwal              | Terakhir  | Selanjutnya |
+---------------------------------------------------------------------------------------------------
+| 102  | Lidah Mertua     | Outdoor  | 14 kali seminggu (2x sehari)   | Hari Ke-3  | Hari Ke-4  |
+| 101  | Semanggi         | Indoor   | 1 kali dalam seminggu          | Hari Ke-1  | Hari Ke-8  |
+---------------------------------------------------------------------------------------------------
+
+===================================================
+         SIMPLE PLANT WATERING SCHEDULE          
+===================================================
+1. Tambah Tanaman
+2. Tampilkan Semua List Tanaman
+3. Jadwal Penyiraman Terdekat
+4. Cari Tanaman
+5. Rekap Status Penyiraman Hari Ini
+6. Keluar Program
+===================================================
+Pilih menu (1-6): 4
+
+Masukkan nama tanaman yang dicari: li
+
+Hasil Pencarian Tanaman:
+-----------------------------------------------------------------------------------------
+| ID: 102 | Nama: Lidah Mertua    | Lokasi: Outdoor | Selanjutnya: Hari Ke-4  |
+-----------------------------------------------------------------------------------------
+
+===================================================
+         SIMPLE PLANT WATERING SCHEDULE          
+===================================================
+1. Tambah Tanaman
+2. Tampilkan Semua List Tanaman
+3. Jadwal Penyiraman Terdekat
+4. Cari Tanaman
+5. Rekap Status Penyiraman Hari Ini
+6. Keluar Program
+===================================================
+Pilih menu (1-6): 6
+
+Arigathanks Gozaimuch (Terima kasih) :3 
+Telah Menggunakan Simple Plant Watering Schedule!
+```
 
 ## Dokumentasi Proyek
 
