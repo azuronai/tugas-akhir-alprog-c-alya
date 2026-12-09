@@ -1,6 +1,7 @@
 # Rancangan dan Progres
 
 ## Psuedocode
+```
 ALGORITMA Simple_Plant_Watering_Schedule_
 
 DEKLARASI:
@@ -217,7 +218,7 @@ DESKRIPSI:
 
     SAMPAI pilihMenu == 6
     SELESAI
-
+```
 ## Rancangan struct
 Data tanaman disimpan dengan tipe data `struct tanaman` berbentuk array statis berkapasitas maksimal 30 elemen (`struct tanaman daftarTanaman[30];`).
 ```c
