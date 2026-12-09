@@ -39,7 +39,6 @@
 - **Kompilasi:** `gcc src/main.c -o simple-plant-watering-schedule`
 - **Cara Menjalankan:** `./simple-plant-watering-schedule` (atau `simple-plant-watering-schedule.exe` pada Windows CMD)
 - **Contoh Penggunaan:**
-    ```c
     1 = Ya, 0 = Tidak (data custom/isi sendiri)
 0
 Data Custom
@@ -95,7 +94,7 @@ Lokasi Penanaman (Indoor = 1 atau Outdoor = 2): 2
 Pilih jadwal (1/2): 2
 Disiram terakhir pada Hari ke-berapa? 3
 
-[Γ£ô] Tanaman 'Lidah Mertua' berhasil ditambahkan!
+Tanaman 'Lidah Mertua' berhasil ditambahkan!
 
 ===================================================
          SIMPLE PLANT WATERING SCHEDULE          
@@ -151,7 +150,6 @@ Pilih menu (1-6): 6
 
 Arigathanks Gozaimuch (Terima kasih) :3 
 Telah Menggunakan Simple Plant Watering Schedule!
-```
 
 ## Dokumentasi Proyek
 
