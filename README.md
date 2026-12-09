@@ -160,6 +160,7 @@ Telah Menggunakan Simple Plant Watering Schedule!
 - [Laporan](docs/laporan.md)
 
 ## Link Video Presentasi
+[Video Presentasi](https://www.instagram.com/reel/Dgu37FWzvNM/?dmpr=MWprdnh2aTFvMWI3Yg==)
 
 ## Keterbatasan Program dan Sumber Pustaka/Kode yang digunakan
 - **Keterbatasan Program** 
