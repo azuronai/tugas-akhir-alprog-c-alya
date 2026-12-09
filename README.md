@@ -25,3 +25,14 @@
 
 -Hanya mencakup penyiraman dengan air tanpa pupuk.
 
+## Daftar Fitur dan Pemetaan Konsep
+| Fitur Program | Konsep Pemrograman | Nama Fungsi / Struktur Data | Lokasi Berkas |
+| :--- | :--- | :--- | :--- |
+| Penyimpanan Data Tanaman | **Array of Struct** | `struct tanaman daftarTanaman[50]` | `src/main.c` |
+| Menambah Tanaman | **Fungsi & Validasi Input** | `tambahTanaman()` | `src/main.c` |
+| Menampilkan Semua Tanaman | **Fungsi & Iterasi Array** | `tampilkanSemuaTanaman()` | `src/main.c` |
+| Mengurutkan Jadwal Penyiraman Terdekat | **Sorting (*Bubble Sort*)** | `jadwalPalingDekat()` | `src/main.c` |
+| Cari Nama Tanaman | **Searching (*Linear Search*)** | `cariTanaman()` & `searchTanpaKapital()` | `src/main.c` |
+| Rekap Hasil Penyiraman Harian | **Fungsi & Pengolahan Kondisi** | `hitungRekapStatus()` | `src/main.c` |
+
+## Lingkungan Pengujian, Kompilasi, dan Cara Menjalankan
