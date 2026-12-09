@@ -388,4 +388,4 @@ int main() {
 }
 ```
 ## Satu kendala dan upaya perbaikannya
-Pada awal pemrograman saya menggunakan dynamic array of struct, malloc ,dan banyak deklarasi namun setelah berdiskusi dan didapatkan jawaban bahwa keduanya terlalu rumit jika dipaksakan untuk lanjut ketahap sorting dan searching akhirnya diubahlah menjadi static array of struct dan menambahkan fungsi intervalHari.
+Pada awal pemrograman saya menggunakan dynamic array of struct dan malloc namun setelah berdiskusi dan didapatkan jawaban bahwa keduanya terlalu rumit jika dipaksakan untuk lanjut ketahap sorting dan searching akhirnya diubahlah menjadi static array of struct dan menambahkan fungsi intervalHari.
