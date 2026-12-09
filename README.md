@@ -17,11 +17,11 @@
 
 - **Batasan Program** 
 
-1. Program hanya menerima input maksimal 30, membuat program tidak cocok bekerja di skala besar.
-2. Belum memiliki penyimpanan permanen, ketika program di tutup semua data akan hilang.
-3. Belum memiliki fitur ubah atau hapus data (*undo*).
-4. Hanya mencakup penyiraman dengan air tanpa pupuk.
-5. Berbasis terminal.
+    1. Program hanya menerima input maksimal 30, membuat program tidak cocok bekerja di skala besar.
+    2. Belum memiliki penyimpanan permanen, ketika program di tutup semua data akan hilang.
+    3. Belum memiliki fitur ubah atau hapus data (*undo*).
+    4. Hanya mencakup penyiraman dengan air tanpa pupuk.
+    5. Berbasis terminal.
 
 
 ## Daftar Fitur dan Pemetaan Konsep
