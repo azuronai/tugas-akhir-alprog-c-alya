@@ -226,7 +226,7 @@ void tambahTanaman (struct tanaman daftar[], int *jumlah){
     daftar[i].jadwalPenyiramanSelanjutnya = daftar[i].hariTerakhirDisiram + daftar[i].intervalHari;
 
     (*jumlah)++;
-    printf("\n[✓] Tanaman '%s' berhasil ditambahkan!\n", daftar[i].namaTanaman);
+    printf("\nTanaman '%s' berhasil ditambahkan!\n", daftar[i].namaTanaman);
 }
 
 void tampilkanSemuaTanaman(struct tanaman daftar[], int jumlah) {
