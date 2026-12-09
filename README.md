@@ -152,6 +152,12 @@ Arigathanks Gozaimuch (Terima kasih) :3
 Telah Menggunakan Simple Plant Watering Schedule!
 
 ## Dokumentasi Proyek
+- [Usulan Masalah](docs/usulan-masalah.md)
+- [Rancangan dan Progres](docs/rancangan.md)
+- [Catatan Proses](docs/catatan-proses.md)
+- [Pengujian](docs/pengujian.md)
+- [Penggunaan AI](docs/penggunaan-ai.md)
+- [Laporan](docs/laporan.md)
 
 ## Link Video Presentasi
 

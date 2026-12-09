@@ -1,6 +1,6 @@
 # Pengujian
 
-# Laporan Pengujian Program (Black-Box Testing)
+# Laporan Pengujian Program
 
 Pengujian dilakukan untuk memverifikasi alur normal, kondisi data kosong, algoritma pencarian (*Linear Search*), algoritma pengurutan (*Bubble Sort*), serta validasi masukan pengguna.
 
