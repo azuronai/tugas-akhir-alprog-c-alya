@@ -353,7 +353,7 @@ void hitungRekapStatus(struct tanaman daftar[], int jumlah) {
         }
     }
 
-    printf("\nDAFTAR PENANAMAN HARI INI:\n");
+    printf("\n REKAP PENANAMAN HARI INI:\n");
     printf("- Total Tanaman tersimpan : %d\n", jumlah);
     printf("- Tanaman Indoor          : %d\n", countIndoor);
     printf("- Tanaman Outdoor         : %d\n", countOutdoor);
